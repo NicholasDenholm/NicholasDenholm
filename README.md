@@ -19,6 +19,8 @@ Here are some ideas to get you started:
 
 <h1 align="center">Hi, I'm Nicholas Denholm</h1>
 
+I'm a developer who enjoys learning by building, experimenting, and occasionally breaking things along the way. My interests span software engineering, machine learning, and AI, with a particular curiosity for understanding how things work under the hood. I'm always exploring new tools, ideas, and projects that challenge me to learn something new.
+
 <!--
 <p align="left"> <img alt="xxx" /> </p>
 <h3 align="left">Connect with me:</h3>
